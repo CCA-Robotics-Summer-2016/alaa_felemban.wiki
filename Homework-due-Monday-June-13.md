@@ -444,3 +444,11 @@ void checkLight () {
 
 **I tried to change things to fix the problem but it gave me this massahe "' turnLeft' cannot be used as a function "**
 **I changed the erorr to  turnLeft; delay ( 1000); and it works but it gave anther error another place which was "  'void turnLeft(int)' redeclared as different kind of symbol "** 
+
+and it finally worked when I deleted 
+
+const int turnLeft = 0;
+
+const int turnRight = 0;
+
+I put it earlier because the moniter told me to try it that way.. 
