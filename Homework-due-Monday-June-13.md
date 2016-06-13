@@ -451,4 +451,4 @@ const int turnLeft = 0;
 
 const int turnRight = 0;
 
-I put it earlier because the moniter told me to try it that way.. 
+I put it earlier because the monitor told me to try it that way..  
