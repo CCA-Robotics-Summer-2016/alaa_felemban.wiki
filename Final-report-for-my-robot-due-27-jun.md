@@ -11,7 +11,8 @@ the plan is to let the robot
  - then check the light sensor 
  - if (analogRead (leftLDR) > analogRead (rightLDR)
   - it will turn Left, and turn right if other
-  - fade
+- Sweep and measure
+ - fade
 
 ## Problems I faced  
   
