@@ -1,5 +1,5 @@
 Final report for my robot
-[http://alaafelemban.tumblr.com/image/146764834634](My robot photo)
+
 ***
 # My plan
 
